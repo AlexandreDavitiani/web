@@ -1,58 +1,822 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="EN">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Georgian Tours">
+  <meta name="keywords" content="Georgia tours, tours in Georgia, private tours Georgia, airport transfer Georgia, Tbilisi tours, wine tours Georgia, mountain tours Georgia">
+  <meta name="description" content="Georgian Tours offers private tours and airport transfers in Georgia with local drivers. Fixed prices, no prepayment. Mountains, wine tours and city trips. Book easily via WhatsApp.">
+  <title>Georgian Tours & Airport Transfers</title>
+  <link rel="stylesheet" href="https://cdn.ayroui.com/1.0/css/tiny-slider.css"/>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flag-icons/css/flag-icons.min.css">
+  <link rel="stylesheet" type="text/css" href="https://npmcdn.com/flatpickr/dist/themes/dark.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/flag-icons/6.8.6/css/flag-icons.min.css"/>
+  <link rel="apple-touch-icon" sizes="72x72" href="img/logo.png">
+  <link rel="apple-touch-icon" sizes="114x114" href="img/logo.png">
+  <link rel="stylesheet" href="css/plugins.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-    <style>
-        body{
-            background-color: azure;
-        }
-        .container{
-            font-size: 16px;
-            padding: 10px;
-            align-items: center;
-        }
-        
-    </style>
+  <div id="preloader"></div>
+  <div class="main-wrapper">
+    <header class="header-style2">
+      <div class="navbar-default">
+        <div class="container">
+          <div class="menu_area">
+            <div class="row align-items-center">
+              <div class="col-12 col-lg-12">
+                <nav class="navbar navbar-expand-lg nav-l-g navbar-light p-0">
+                  <div class="navbar-header navbar-header-custom">
+                    <a href="index.html" class="navbar-brand logodefault"><img id="logo" src="img/logo.png" alt=""></a>
+                  </div>
+                  <div class="attr-nav align-items-lg-center ms-lg-auto">
+                    <button class="navbar-toggler nav-t-g" type="button" data-bs-toggle="collapse" data-bs-target="#nav" 
+                     aria-controls="nav" 
+                     aria-expanded="false">
+                  </button>
+                  <ul class="navbar-nav align-items-lg-center ms-auto" id="nav" >
+                    <li><a href="tours.html">Tours</a></li>
+                    <li><a href="transfer.html">Airport Transfer</a></li>
+                    <li><a href="cars.html">Our Cars</a></li>
+                    <li><a href="about.html">About US</a></li>
+                    <li><a href="reviews.html">Reviews</a></li>
+                    <li><a href="#contact" class="gold-btn" >Contact US</a></li>
+                    <div class="attr-nav align-items-lg-center ms-lg-auto"></div>    
+                  </ul>   
+                </div>
+                <div class="container-none attr-nav align-items-lg-center ms-lg-auto"></div>      
+              </nav>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="container-first-slide"> 
+  <h1 class="p-txt">Transfer and tours around Georgia <br> from private drivers</h1>
+  <p class="text-muted p-txt-sc">Georgian Tours & Airport Transfers </p>
+
+  <div class="container d-none">
+  <div class="search-box shadow-lg p-3 rounded-4 ">
+    <form id="searchForm">
+      <div class="row g-3 align-items-center">
+        <div class="col-md-4">
+          <div class="input-group input-custom">
+            <span class="input-group-text">
+              <i class="bi bi-geo-alt-fill"></i>
+            </span>
+            <input id="fromCity" list="cities-from" class="form-control"
+                   placeholder="Tbilisi" name="from">
+            <datalist id="cities-from">
+              <option value="Тбилиси">
+              <option value="Батуми">
+              <option value="Кутаиси">
+              <option value="Адигени">
+            </datalist>
+          </div>
+        </div>
+
+      
+        <div class="col-md-4">
+          <div class="input-group input-custom">
+            <span class="input-group-text">
+              <i class="bi bi-flag-fill"></i>
+            </span>
+            <input id="toCity" list="cities-to" class="form-control"
+                   placeholder="To" name="to">
+            <datalist id="cities-to">
+              <option value="Абаша">
+              <option value="Зугдиди">
+              <option value="Поти">
+              <option value="Местиа">
+            </datalist>
+          </div>
+        </div>
+
+        <div class="col-md-3">
+          <div class="input-group input-custom">
+            <span class="input-group-text">
+              <i class="bi bi-calendar-event"></i>
+            </span>
+            <input type="text" id="tourDate" class="form-control"
+             placeholder="Travel date">
+          </div>
+        </div>
+
+        <div class="col-md-1 d-grid">
+          <button type="button" id="bookBtn" class="btn-search">
+            <i class="bi bi-search"></i>
+          </button>
+        </div>
+      </div>
+    </form>
+  </div>
+</div>
 <div class="container">
-<div style="text-align: center; padding: 10px; font-size: 18px;" >
-    Школa «Усмунк» Российско-Армянского (Славянского) университета открылась 1-го сентября
-2009г.  
-<br>
+  <a href="https://wa.me/995597729922" class="gold-btn"> Book Tours & Airport Transfers</a>
 </div>
-<div></div>
-«Мы сделали еще один шаг вперед, мы открываем школу РАУ и в этом году мы
-принимаем первоклассников, - отметил  ректор РАУ Армен Размикович Дарбинян на открытии
-школы.
+</section>
 
-<br>
 
-В настоящее время в школе действует начальная школа (1-4 классы), средняя школа (5-9
-классы) и старшая школа (10-12 классы). 
-<br>
-Начальная школа работает с продленным учебным днем (с 9:00 до 16:35), домашние задания
-выполняются под контролем учителей. В школе имеется столовая. Ученикам младшей школы
-предоставляется двухразовое питание: завтрак (10:30 -11:00) и обед (13:30-14:00). В каждом
-классе обучается не более 14 человек. В школе работает детский психолог.
-<br>
-В старшей школе учебный процесс контролируется соответствующими кафедрами
-университета. Особое внимание уделяется эстетическому воспитанию учащихся. В школе
-функционируют музыкальный театр. Ученики старшей школы принимают активное участие в
-клубах РАУ: Литературном клубе, Киноклубе, Политическом клубе и т.д.
-Важное место отводится физическому воспитанию, выработке правильной осанки у детей. В
-расписании учеников младшей школы входит урок танцев. В распоряжении школьников
-просторные классы с индивидуальными партами  и шкафами, кабинет информатики, игровая
-комната, спортзал, медпункт.
-<br>
-Ученики участвуют во многих мероприятиях, организуемых РАУ. Кроме того, ученики могут
-пользоваться всеми техническими, лабораторными средствами РАУ, компьютерными
-аудиториями, университетской библиотекой, спортивным комплексом с теннисными кортами,
-футбольным полем, тренажерными  залами.
-<br>
-В случае необходимости ученикам предоставляется школьный транспорт.
+
+
+<section class="container-about-tours">
+  <div class="container z-index-9 position-relative">
+    <div class="title-style3 text-center wow fadeIn" data-wow-delay="100ms">
+      <h3 class="h1 mb-5 section-title">Tours in Georgia</h3>
+    </div>
+    <p class="categories-section text-white">Our team will make your holiday in Georgia unforgettable.</p>
+    <div class="swiper mySwiper pb-5">
+      <div class="swiper-wrapper">    
+
+        <div class="swiper-slide">
+            <div class="gt-card">
+              <div class="gt-card-img-wrapper">
+                <img src="img/kazbegi.jpg" class="gt-card-img" alt="Kazbegi">   
+                  </div>    
+                   <div class="gt-card-body">
+                   <div>
+                 <h3 class="gt-card-title text-black">Kazbegi</h3>
+                <span class="gt-category-tag">Popular Tour</span>
+               </div>          
+             <a href="#" class="gt-btn-detail">Details</a>
+             </div>
+           </div>           
+        </div>
+
+             <div class="swiper-slide">
+            <div class="gt-card">
+              <div class="gt-card-img-wrapper">
+                <img src="img/kakheti.jpg" class="gt-card-img" alt="Kakheti">   
+                  </div>    
+                   <div class="gt-card-body">
+                   <div>
+                 <h3 class="gt-card-title text-black">Kakheti Wine Tour</h3>
+                <span class="gt-category-tag">Popular Tour</span>
+               </div>          
+             <a href="#" class="gt-btn-detail">Details</a>
+             </div>
+           </div>           
+        </div>
+
+
+             <div class="swiper-slide">
+            <div class="gt-card">
+              <div class="gt-card-img-wrapper">
+                <img src="img/tbilisi.jpg" class="gt-card-img" alt="Tbilisi">   
+                  </div>    
+                   <div class="gt-card-body">
+                   <div>
+                 <h3 class="gt-card-title text-black">Tbilisi City Tour</h3>
+                <span class="gt-category-tag">Popular Tour</span>
+               </div>          
+             <a href="#" class="gt-btn-detail">Details</a>
+             </div>
+           </div>           
+        </div>
+
+
+             <div class="swiper-slide">
+            <div class="gt-card">
+              <div class="gt-card-img-wrapper">
+                <img src="img/gudauri.jpg" class="gt-card-img" alt="Gudauri">   
+                  </div>    
+                   <div class="gt-card-body">
+                   <div>
+                 <h3 class="gt-card-title text-black">Gudauri Tour</h3>
+                <span class="gt-category-tag">Popular Tour</span>
+               </div>          
+             <a href="#" class="gt-btn-detail">Details</a>
+             </div>
+           </div>           
+        </div>
+
+
+             <div class="swiper-slide">
+            <div class="gt-card">
+              <div class="gt-card-img-wrapper">
+                <img src="img/dashbashi.avif" class="gt-card-img" alt="Dashbashi ">   
+                  </div>    
+                   <div class="gt-card-body">
+                   <div>
+                 <h3 class="gt-card-title text-black">Dashbashi Tour</h3>
+                <span class="gt-category-tag">Popular Tour</span>
+               </div>          
+             <a href="#" class="gt-btn-detail">Details</a>
+             </div>
+           </div>           
+        </div>
+          
+
+        </div>
+        <div class="swiper-pagination"></div> 
+       </div>
+      <div class="text-center mt-3">
+     <a href="tours.html" class="feedback-btn">All Georgian Tours  </a>
+   </div>
+  </div>
+</section>
+
+
+  <section class="container-explanation steps-section py-5 text-white" style="background-color: #000;">
+    <div class="container text-center">
+        <h2 class="main-title mb-5">JUST 3 STEPS TO YOUR DREAM TOUR!</h2>
+        
+        <div class="row g-4 justify-content-center">
+            <div class="col-lg-4 col-md-6">
+                <div class="step-card">
+                    <div class="step-number">1</div>
+                    <div class="step-icon">
+                        <i class="bi bi-calendar4-range"></i>
+                    </div>
+                    <h4 class="step-title">SELECT DATES AND ROUTE</h4>
+                    <p class="step-description">Online booking without prepayments and hidden fees</p>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="step-card">
+                    <div class="step-number">2</div>
+                    <div class="step-icon">
+                        <i class="bi bi-car-front"></i>
+                    </div>
+                    <h4 class="step-title">BOOKING CONFIRAMTION</h4>
+                    <p class="step-description">We'll assign the best driver and send you next information via WhatsApp.</p>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="step-card">
+                    <div class="step-number">3</div>
+                    <div class="step-icon">
+            <i class="bi bi-cash-stack"></i>
+        </div>
+                    <h4 class="step-title">PAYMENT AFTER THE TOUR</h4>
+                    <p class="step-description">Enjoy the ride, pay at the end </p>
+                </div>
+            </div>
+        </div>
+
+        <button class="btn-pickup mt-5">BOOK TOUR</button>
+    </div>
+</section>
+  
+  <section id="about" class="py-5" style="background: #111;">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-6 mb-4 mb-md-0">
+          <img src="img/logo-wthb.png" alt="Georgia Tours" class="img-fluid rounded-4"/>
+        </div>
+        <div class="col-md-6 ">
+          <h2 class="display-5 fw-bold mb-3">About Us</h2>
+          <p class="lead text-white">
+            We are a premium tour service based in Georgia, offering unforgettable travel experiences across the country.
+            Our mission is to show the hidden beauty of Georgia to the world — from ancient monasteries to modern cities.
+          </p>
+          <p class="text-white">
+            Whether you're interested in wine tasting in Kakheti, hiking in Kazbegi,
+            or exploring the vibrant streets of Tbilisi, our curated tours are designed for comfort, authenticity, and unforgettable moments.
+          </p>
+          <a href="#contact" class="feedback-btn mt-3">Get in Touch</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+
+  <section class="container-explanation-2 steps-section py-5 text-white" style="background-color: #000;">
+    <div class="container text-center">
+        <h2 class="main-title-2 mb-5">Comfortable Airport Transfer</h2>
+        
+        <div class="row g-4 justify-content-center">
+            <div class="col-lg-4 col-md-6">
+                <div class="step-card">
+                    <div class="step-number">1</div>
+                    <div class="step-icon">
+                      <i class="bi bi-bus-front"></i>
+                    </div>
+                    <h4 class="step-title">SELECT DATES AND ROUTE</h4>
+                    <p class="step-description">Online booking without prepayments and hidden fees</p>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="step-card">
+                    <div class="step-number">2</div>
+                    <div class="step-icon">
+                      <i class="bi bi-person-badge"></i>
+                    </div>
+                    <h4 class="step-title">BOOKING CONFIRAMTION</h4>
+                    <p class="step-description">We'll assign the best driver and send you next information via WhatsApp.</p>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="step-card">
+                    <div class="step-number">3</div>
+                    <div class="step-icon">
+                      <i class="bi bi-calendar-x"></i>
+        </div>
+                    <h4 class="step-title">FREE CANCEL</h4>
+                    <p class="step-description">Free cancellation is available up to 24 hours before the scheduled transfer.</p>
+                </div>
+            </div>
+        </div>
+
+        <button class="btn-pickup mt-5">BOOK TRANSFER</button>
+    </div>
+</section>
+
+
+  
+  <section class="testimonial-one">
+    <div class="section-title-seven">
+      <div class="container">
+        <div class="row">
+          <div class="col-12">
+            <div class="section-title align-center">
+              <h2 class="fw-bold sp-cl">Our employees</h2>   
+              <h5>Our team will make your holiday in Georgia unforgettable.</h5>    
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="container">
+      <div class="testimonial-one-wrapper">
+        <div class="row justify-content-center">
+          <div class="col-md-9 col-lg-12">
+            <div class="row testimonial-one-active">
+              <div class="col-lg-4">
+                <div class="single-testimonial text-center">
+                  <div class="testimonial-image">
+                    <img src="img/amina.avif" alt="Author"/>
+                    <div class="quote-icon">
+                      <i class="lni lni-quotation"></i>
+                    </div>
+                  </div>
+                  <div class="testimonial-content">
+                    <p class="text">
+                      She oversees all tours and bookings to ensure every client has the perfect vacation. 
+                      She knows all the itineraries and helps you choose the perfect tour to suit your needs.
+                    </p>
+                    <h6 class="author-name">Tour Manager </h6>
+                    <span class="sub-title">Natalya</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-4">
+                <div class="single-testimonial text-center">
+                  <div class="testimonial-image">
+                    <img src="img/john.jpg" alt="Author" />
+                    <div class="quote-icon">
+                      <i class="lni lni-quotation"></i>
+                    </div>
+                  </div>
+                  <div class="testimonial-content">
+                    <p class="text">
+                      Creates beautiful tour descriptions and curates photos and videos to help you choose the perfect itinerary. 
+                      He ensures that the information is up-to-date and understandable.
+                    </p>
+                    <h6 class="author-name">Content Manager</h6>
+                    <span class="sub-title">David</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-4">
+                <div class="single-testimonial text-center">
+                  <div class="testimonial-image">
+                    <img src="img/fiona.avif" alt="Author" />
+                    <div class="quote-icon">
+                      <i class="lni lni-quotation"></i>
+                    </div>
+                  </div>
+                  <div class="testimonial-content">
+                    <p class="text">
+                     She's always online and answers clients' questions via messaging apps and social media. 
+                     She'll help you book a tour, clarify details, and choose the best option quickly.
+                    </p>
+                    <h6 class="author-name">Chat operator</h6>
+                    <span class="sub-title">Aleksandra</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-4">
+                <div class="single-testimonial text-center">
+                  <div class="testimonial-image">
+                    <img src="img/dima.avif" alt="Author"/>
+                    <div class="quote-icon">
+                      <i class="lni lni-quotation"></i>
+                    </div>
+                  </div>
+                  <div class="testimonial-content">
+                    <p class="text">
+                     He is responsible for promoting our tours online – on Facebook, Instagram, and Google. 
+                     He ensures that our offers are seen by those looking for the perfect vacation.
+                    </p>
+                    <h6 class="author-name">Advertising specialist</h6>
+                    <span class="sub-title">Giorgi</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+ <section class="py-5 bg-lg-black text-white">
+    <div class="container">
+      <div class="row text-center">  
+        <div class="col-md-3 mb-4">
+          <h2 class="fw-bold display-5 counter text-white" data-target="7" data-format="">0</h2>
+          <p class="mt-2">Years of Experience</p>
+        </div>      
+        <div class="col-md-3 mb-4">
+          <h2 class="fw-bold display-5 counter text-white " data-target="3" data-format="K+">0</h2>
+          <p class="mt-2">Satisfied Travelers All Over The World</p>
+        </div>           
+        <div class="col-md-3 mb-4">
+          <h2 class="fw-bold display-5 counter text-white" data-target="50" data-format="+">0</h2>
+          <p class="mt-2">Tours Available</p>
+        </div>    
+        <div class="col-md-3 mb-4">
+          <h2 class="fw-bold display-5 counter text-white" data-target="100" data-format="%">0</h2>
+          <p class="mt-2">Satisfaction Rate</p>
+        </div>    
+      </div>
+    </div>
+  </section>
+
+
+  <section class="container-comment">
+
+    <div class="container my-5">
+<div class="section-title align-center">
+              <h2 class="fw-bold sp-cl">All Ratings & Reviews</h2>   
+              <h4></h4>    
+            </div>
+  <!-- Rating block -->
+  <div class="card p-4 mb-4">
+    <h5 class="mb-3"> Rated 4.5 out of 5 
+    <i class="bi bi-star-fill"></i></h5>
+
+    <div class="rating-row" data-percent="96">
+      <span>5 Star</span>
+      <div class="progress">
+        <div class="progress-bar"></div>
+      </div>
+      <span>96%</span>
+    </div>
+
+    <div class="rating-row" data-percent="4">
+      <span>4 Star</span>
+      <div class="progress">
+        <div class="progress-bar"></div>
+      </div>
+      <span>4%</span>
+    </div>
+
+    <div class="rating-row" data-percent="0">
+      <span>3 Star</span>
+      <div class="progress">
+        <div class="progress-bar"></div>
+      </div>
+      <span>0%</span>
+    </div>
+
+    <div class="rating-row" data-percent="0">
+      <span>2 Star</span>
+      <div class="progress">
+        <div class="progress-bar"></div>
+      </div>
+      <span>0%</span>
+    </div>
+
+      <div class="rating-row" data-percent="0">
+      <span>1 Star</span>
+      <div class="progress">
+        <div class="progress-bar"></div>
+      </div>
+      <span>0%</span>
+    </div>
+
+    
+  </div>
+
+
 </div>
-</body>
-</html>
+  
+  <div class="container z-index-9 position-relative">
+    <!-- <div class="title-style3 text-center wow fadeIn" data-wow-delay="100ms">
+      <h3 class="h1 mb-5 section-title">Tours in Georgia</h3>
+    </div> -->
+
+    <div class="swiper mySwiper pb-5">
+      <div class="swiper-wrapper">
+        
+
+<div class="swiper-slide">
+  <div class=" shadow-sm border rounded-3 p-4 d-flex flex-column ">
+    <div class="stars-rating mb-3">
+      <i class="bi bi-star-fill text-warning"></i>
+      <i class="bi bi-star-fill text-warning"></i>
+      <i class="bi bi-star-fill text-warning"></i>
+      <i class="bi bi-star-fill text-warning"></i>
+      <i class="bi bi-star-fill text-warning"></i>
+    </div>
+    <div class="d-flex flex-column flex-grow-1">
+      <p class="review-text mb-4 text-white">
+        Great city tour! Our driver was very friendly and showed us places we would never find ourselves. Perfect first day in Tbilisi.
+      </p>
+      <div class="apt-content-footer d-flex align-items-center">
+        <span class="fi fi-ru"></span>
+        <div class="author-info ">
+          <span class="fw-bold small text-primary" style="line-height: 1.2; padding-left: 5px;">@Bondarenko</span>
+        </div>  
+      </div>
+      <small class="text-white-50 container-footer-date ">January 2026 .</small>
+    </div>
+  </div>
+</div>
+
+
+<div class="swiper-slide">
+  <div class=" shadow-sm border rounded-3 p-4 d-flex flex-column ">
+    <div class="stars-rating mb-3">
+      <i class="bi bi-star-fill text-warning"></i>
+      <i class="bi bi-star-fill text-warning"></i>
+      <i class="bi bi-star-fill text-warning"></i>
+      <i class="bi bi-star-fill text-warning"></i>
+      <i class="bi bi-star-fill text-warning"></i>
+    </div>
+    <div class="d-flex flex-column flex-grow-1">
+      <p class="review-text mb-4 text-white">
+        Thanks to this website, we planned our trip effortlessly and completely fell in love with Georgia. Every tour was amazing and unforgettable
+      </p>
+      <div class="apt-content-footer d-flex align-items-center">
+        <span class="fi fi-ae"></span>
+        <div class="author-info ">
+          <span class="fw-bold small text-primary" style="line-height: 1.2; padding-left: 5px;">@Ahmed</span>
+        </div>
+      </div>
+      <small class="text-white-50 container-footer-date ">December 2025 .</small>
+    </div>
+  </div>
+</div>
+
+<div class="swiper-slide">
+  <div class=" shadow-sm border rounded-3 p-4 d-flex flex-column ">
+    <div class="stars-rating mb-3">
+      <i class="bi bi-star-fill text-warning"></i>
+      <i class="bi bi-star-fill text-warning"></i>
+      <i class="bi bi-star-fill text-warning"></i>
+      <i class="bi bi-star-fill text-warning"></i>
+      <i class="bi bi-star-fill text-warning"></i>
+    </div>
+    <div class="d-flex flex-column flex-grow-1">
+      <p class="review-text mb-4 text-white">
+        Fantastic day exploring Tbilisi! The driver was kind, knowledgeable, and helped us see unique places. Everything was well organized.
+      </p>
+      <div class="apt-content-footer d-flex align-items-center">
+        <span class="fi fi-ua"></span>
+        <div class="author-info ">
+          <span class="fw-bold small text-primary" style="line-height: 1.2; padding-left: 5px;">@Shevchenko</span>
+        </div>  
+      </div>
+      <small class="text-white-50 container-footer-date ">January 2026 .</small>
+    </div>
+  </div>
+</div>
+
+
+<div class="swiper-slide">
+  <div class=" shadow-sm border rounded-3 p-4 d-flex flex-column ">
+    <div class="stars-rating mb-3">
+      <i class="bi bi-star-fill text-warning"></i>
+      <i class="bi bi-star-fill text-warning"></i>
+      <i class="bi bi-star-fill text-warning"></i>
+      <i class="bi bi-star-fill text-warning"></i>
+      <i class="bi bi-star-fill text-warning"></i>
+    </div>
+    <div class="d-flex flex-column flex-grow-1">
+      <p class="review-text mb-4 text-white">
+        Amazing tour! Our guide explained everything clearly and shared interesting stories. Highly recommend this experience.
+      </p>
+      <div class="apt-content-footer d-flex align-items-center">
+        <span class="fi fi-ph"></span>
+        <div class="author-info ">
+          <span class="fw-bold small text-primary" style="line-height: 1.2; padding-left: 5px;">@Bagwis</span>
+        </div>  
+      </div>
+      <small class="text-white-50 container-footer-date ">November 2025 .</small>
+    </div>
+  </div>
+</div>
+
+
+<div class="swiper-slide">
+  <div class=" shadow-sm border rounded-3 p-4 d-flex flex-column ">
+    <div class="stars-rating mb-3">
+      <i class="bi bi-star-fill text-warning"></i>
+      <i class="bi bi-star-fill text-warning"></i>
+      <i class="bi bi-star-fill text-warning"></i>
+      <i class="bi bi-star-fill text-warning"></i>
+      <i class="bi bi-star-fill text-warning"></i>
+    </div>
+    <div class="d-flex flex-column flex-grow-1">
+      <p class="review-text mb-4 text-white">
+        Thanks to this website, we discovered the best tours and fell in love with Georgia. Our trip became unforgettable!
+      </p>
+      <div class="apt-content-footer d-flex align-items-center">
+        <span class="fi fi-kz"></span> 
+        <div class="author-info ">
+          <span class="fw-bold small text-primary" style="line-height: 1.2; padding-left: 5px;"> @Akhmedov</span>
+        </div>  
+      </div>
+      <small class="text-white-50 container-footer-date ">December 2025 .</small>
+    </div>
+  </div>
+</div>
+
+<div class="swiper-slide">
+  <div class=" shadow-sm border rounded-3 p-4 d-flex flex-column ">
+    <div class="stars-rating mb-3">
+      <i class="bi bi-star-fill text-warning"></i>
+      <i class="bi bi-star-fill text-warning"></i>
+      <i class="bi bi-star-fill text-warning"></i>
+      <i class="bi bi-star-fill text-warning"></i>
+      <i class="bi bi-star-fill text-warning"></i>
+    </div>
+    <div class="d-flex flex-column flex-grow-1">
+      <p class="review-text mb-4 text-white">
+        Booking through this website was so easy! We explored Georgia, found hidden gems, and instantly fell in love with the country. 
+      </p>
+      <div class="apt-content-footer d-flex align-items-center">
+        <span class="fi fi-in"></span>
+        <div class="author-info ">
+          <span class="fw-bold small text-primary" style="line-height: 1.2; padding-left: 5px;"> @Chaturvedi</span>
+        </div>  
+      </div>
+      <small class="text-white-50 container-footer-date ">January 2026 .</small>
+    </div>
+  </div>
+</div>
+
+
+
+
+        
+
+      </div>
+      <div class="swiper-pagination"></div>
+    </div>
+  </div>
+
+  <div class="text-center mt-3">
+    <a href="reviews.html" class=" feedback-btn ">See all reviews  </a>
+  </div>
+  
+  </div>
+</section>
+
+  
+
+ 
+  
+ <section class="contact-form" >
+  <div class="feedback-section" id="contact">
+    <form id="feedbackForm" class="feedback-box" action="contact.php" method="POST" >     
+      <h2 class="feedback-title">Contact Us</h2>
+      <input class="feedback-input" type="text" name="name" placeholder="Your Name" required>
+      <input class="feedback-input" type="email" name="email" placeholder="Email" required>
+      <input class="feedback-input" type="number" name="number" placeholder="Phone Number" required>
+      <textarea class="feedback-textarea" name="message" placeholder="Your message" rows="4" required></textarea>
+      <input type="text" name="website" class="hp-field" autocomplete="off">
+      <input type="hidden" name="form_time" value="" id="formTime">
+      <button class="feedback-btn" type="submit">Send</button>
+         <ul class="ps-0 mb-0 c-social d-flex align-items-center justify-content-center">
+           <a href="#"> <li class="pd"><i class="fab fa-facebook-f"></i></li></a>
+           <a href="#"> <li class="pd"><i class="fab fa-instagram"></i></li></a>
+           <a href="#"> <li class="pd"><i class="fab fa-whatsapp"></i></li></a> 
+           <a href="#"> <li class="pd"><i class="fab fa-tiktok"></i></li></a> 
+          </ul>
+    </form>
+    
+  </div>
+  <div id="feedbackBanner" class="feedback-banner"></div>
+</section>
+
+
+
+
+
+  <footer class="footer-style1 container-blck">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-3 mb-1-9 mb-lg-0 wow fadeIn" data-wow-delay="100ms">
+          <img class="footer-logo" src="img/logo.png" class="mb-4" alt="logo-footer" />
+          <div class="social-icons2">
+            <ul class="ps-0 mb-0">
+              <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+              <li><a href="#"><i class="fab fa-instagram"></i></a></li>
+              <li><a href="#"><i class="fab fa-whatsapp"></i></a></li>
+              <li><a href="#"><i class="fab fa-tiktok"></i></a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-lg-9">
+          <div class="row">
+            <div class="col-12 mb-1-9 pb-4 border-bottom border-color-light-white wow fadeIn" data-wow-delay="100ms">
+              <div class="row">
+                <div class="col-md-6 col-lg-6 mb-4 mb-lg-0">
+                  <div class="d-flex">
+                    <div class="flex-shrink-0">
+                      <i class="ti-mobile display-20 special-gold"></i>
+                    </div>
+                    <div class="flex-grow-1 ms-3">
+                      <h6 class="text-white mb-1">Contact</h4>
+                        <p class="mb-0 text-white opacity8 small">+995 597 729 922</p>   
+                        <p class="mb-0 text-white opacity8 small">+995 591 512 264</p>   
+                      </div>
+                    </div>
+                  </div>
+                  
+                  <div class="col-md-6 col-lg-6 mb-4 mb-lg-0">
+                    <div class="d-flex">
+                      <div class="flex-shrink-0">
+                        <i class="ti-email display-20 special-gold"></i>
+                      </div>
+                      <div class="flex-grow-1 ms-3">
+                        <h6 class="text-white mb-1">Mail</h4>
+                          <p class="mb-0 text-white opacity8 small">georgian.tour17@gmail.com</p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>               
+                </div>
+                <div class="col-sm-12 col-lg-12 mb-1-9 mb-lg-0 wow fadeIn" data-wow-delay="100ms">
+                    <div class="row">
+                      <div class="col-lg-6">
+                        <ul class="ps-0 mb-0">
+                          <li><a href="#">FAQ</a></li>
+                          <li><a href="#">Privacy Policy</a></li>
+                        </ul>
+                       </div>
+                       <div class="col-lg-6">
+                         <ul class="ps-0 mb-0">
+                          <li><a href="#">Tours</a></li>
+                          <li><a href="#">About Us</a></li>
+                       </ul>
+                     </div>
+                   </div>
+                 </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bar wow fadeIn" data-wow-delay="100ms">
+          <div class="container">
+            <div class="row">
+              <div class="col-lg-12 text-center">
+                <p>Copyright © 2025 | <a href="https://wa.me/995597729922" class="special-white"> Created By ADeveloper</a></p>
+              </div> 
+            </div>
+          </div>
+        </div>
+      </footer> 
+    </div>
+    <a href="https://wa.me/995597729922" target="_blank"  id="whatsapp-btn"  class=" whatsapp-btn ">
+     <i class="bi bi-whatsapp"></i>
+    </a>
+
+  
+
+    <a href="#" class="scroll-to-top"><i class="ti-arrow-up" aria-hidden="true"></i></a>
+    <script src="js/jquery.min.js"></script>
+    <script src="js/popper.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/core.min.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/plugins.js"></script>
+    <script src="https://cdn.ayroui.com/1.0/js/tiny-slider.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+    <script src="https://npmcdn.com/flatpickr/dist/l10n/ru.js"></script>
+    <script src="js/mtaway.js"></script>
+  </body>
+  </html>
